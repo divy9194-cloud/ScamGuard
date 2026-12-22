@@ -23,3 +23,7 @@ Never enter real bank or card credentials. Only sample data is used: `SBX-MERCHA
 
 ## Limits and next steps
 No camera or QR image decoding, screenshot OCR, voice input or saved history yet. No Kotlin module.
+
+
+
+                                   
